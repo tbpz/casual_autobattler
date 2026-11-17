@@ -16,6 +16,34 @@
 
 ---
 
+### [2026-11-17 #2] Wrote the three masterpiece guesses as text, when Tu judges by seeing
+
+- **Said:** three half-page stories of a "first evening" would give Tu a picture of his whole masterpiece.
+- **Actually:** none of them made him want to play; he could not even picture them ("I have a hard time even
+  imagine the game you are describing").
+- **Caught by:** Tu's answer after reading.
+- **Why:** memory and CLAUDE.md already say ideas that need a paragraph get rejected and that what he can't
+  picture should be drawn. I wrote paragraphs anyway. The guesses were also my inventions, not built from
+  anything he reacted to.
+- **Tag:** ignored a known preference
+
+---
+
+### [2026-11-17 #1] Handed Tu the reworked map 1 where the things to use didn't look like what they are
+
+- **Said:** the reworked map 1 was checked (by script and in a browser) and ready to play.
+- **Actually:** the brambles, the seed, the pulled-up bridge and the rope post were coloured squares
+  Tu could not name, even after finishing. A tree chewed down showed up as logs with no fall. He
+  solved each puzzle by ruling things out, so no smart moment came.
+- **Caught by:** Tu's answers after playing ("I can't even guess what they are after I complete the
+  game").
+- **Why:** the check proved every puzzle can be solved, and the browser check only proved the page
+  draws. Neither asked "would Tu know what this is just by looking?" — the same gap as both map 8
+  entries.
+- **Tag:** checked the rules, not what the screen shows
+
+---
+
 ### [2026-11-10 #1] Said the reworked map 1's check would take a few minutes; it could never finish
 
 - **Said:** the map check "takes a few minutes" and would let me know when it was done.

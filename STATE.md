@@ -2,7 +2,7 @@
 
 > **What this file is:** where the project stands right now, and what to do next. Present tense only.
 > **Read this first** in every session. Layer 1 ends at the rule — that's the 60-second read. Layer 2 is the working index.
-> **Last synced:** 2026-11-10
+> **Last synced:** 2026-11-17
 
 ## What this is
 
@@ -17,20 +17,19 @@ The search for what Tu's masterpiece game looks like, made for Tu first.
 
 > **"I can see a place I can't reach yet, and I want to find the way there."**
 
-- Three map bets are verified: map discovery pulls Tu to finish a sitting, a find is worth having when it changes how he moves, and a find is fun when using it needs a new idea.
-- The new idea comes from the world working by rules Tu can guess from what he sees, then test (DECISIONS 2026-11-07 and 2026-11-10).
-- **Coming back** is tested as five different maps, one per evening, about 10 minutes each; creatures Tu catches follow him and come along to the next map.
-- Each evening must also give a "that's smart" moment; every rare find needs two things used together.
+- Four map lines are verified: map discovery pulls Tu to finish a sitting, a find is worth having when it changes how he moves, a find is fun when using it needs a new idea, and everything he can use looks like what it is.
+- **Coming back** is tested as five different maps, one per evening, about 10 minutes each; creatures Tu catches follow him to the next map.
+- Tu cannot yet picture his whole masterpiece, and has lost belief that improving one idea step by step gets there (DECISIONS 2026-11-17).
 
 ## Where it stands
 
-Tu played map 1 of the evenings sketch once: new things and he wanted the next map, but no "that's smart" moment. Map 1 is reworked with a new layout and new puzzles, checked, and on the sketch page; Tu's old map 1 save is cleared. Its new rules stay hidden from Tu until he has played it. Map 2 is built only after Tu has played the new map 1.
+The map sketch keeps getting better, but Tu feels empty because he has no picture of the whole game it belongs to. The next step is finding that picture by reacting to real games, not by reading written guesses. Map 1 of the evenings sketch is redrawn, ready on the sketch page, and not yet replayed.
 
 ## Next up
 
-1. **Tu plays the new map 1 one evening, to the end**, on his phone, then answers the questions in the first tuning fold of `BETS.html`.
-2. **Log the result**, then write down the new map 1's hidden rules in DECISIONS.
-3. **Build map 2** with a new world thing, bringing Tu's followers along.
+1. **Tu watches the store videos of the eight games** listed in DECISIONS 2026-11-17 and answers "Would I want to play this tonight? yes / no" for each, adding any other game that comes to mind.
+2. **For each yes, Claude asks what in the video made him say yes**, one game at a time; the picture starts as "like this game, but with…".
+3. Decide with Tu what the picture means for the map sketch and the map 1 replay.
 
 ---
 
@@ -43,7 +42,8 @@ Tu played map 1 of the evenings sketch once: new things and he wanted the next m
 | Map sketch 5 | played-verified (moves bet passed; still plain) | `sketches/map-5/index.html` |
 | Map sketches 6 and 7 | played; idea bet tries 1 and 2, not passes | `sketches/map-6/`, `sketches/map-7/` |
 | Map sketch 8 | played-verified (idea bet passed; a little plain) | `sketches/map-8/index.html` |
-| Evenings sketch, map 1 (reworked) | batch-verified, browser-checked, not played | `sketches/evenings/index.html` |
+| Evenings sketch, map 1 (reworked, redrawn) | batch-verified, browser-checked, not replayed; tuning try 3 of 3 | `sketches/evenings/index.html` |
+| Map 1 looks page | Tu picked C; not published anywhere now | `sketches/evenings/looks.html` |
 | Evenings sketch, maps 2 to 5 | not started | — |
 | The prototype as a whole: not built on, kept as it is | built | `prototype/`, `prototype/COMMANDS.md` |
 
@@ -53,13 +53,14 @@ The objective, the setup, the three pillars, the verified list, the bets in test
 
 ## Open questions
 
-- What sketch or game can test "less to keep in my head"? Waits until the evenings sketch is played.
+- Does the map 1 replay wait until Tu has a picture of the whole game? Claude suggested waiting; Tu has not decided.
+- What sketch or game can test "less to keep in my head"? Waits until the evenings sketch passes or runs out of tries.
 
 ## How to work here
 
 - Read order: this file → [REFERENCE.md](REFERENCE.md) for the prototype's shape (stale on the core loop) → [DECISIONS.md](DECISIONS.md) **by grep only**; every entry is tagged `[game]` or `[workflow]`, its header lists the dropped systems, and entries below its archive rule predate the 2026-07-18 pivot.
 - Decisions Tu states are logged at once via the `decision-log` skill, except one that breaks a verified bet: that is flagged to Tu first (`CLAUDE.md`, DECISION protocol). A "feels wrong" note is named and diagnosed before anything is built.
-- A sketch is one self-contained `index.html` under `sketches/`, published to the one sketch page (`CLAUDE.md`, "Publishing sketches"). The evenings check: `node sketches/evenings/check-evenings.js sketches/evenings/index.html` (about 25 s).
-- The evenings sketch keeps one save for all its maps, so a republish keeps Tu's followers; each new map goes into the same file, and bumping `MAP_VER` clears that map's save.
-- Never show a puzzle's answer before Tu plays it: a sketch's rules block and its check script stay out of chat, STATE and DECISIONS until he has played.
-- Branch: all work is on `dev/merge-heroes`; `main` is behind it, and merging to `main` is not decided. The prototype still runs (`npm run dev`, `npm run check`; links in `prototype/COMMANDS.md`); canvas: https://claude.ai/artifact/73dix2PGsz2Y7BBDMNbzny, recipe in [design/HANDOFF.md](design/HANDOFF.md).
+- Tu judges by seeing, not reading: show him something real or drawn, never a paragraph to imagine (MISTAKES 2026-11-17 #2).
+- A sketch is one self-contained `index.html` under `sketches/`, published to the one sketch page (`CLAUDE.md`, "Publishing sketches"). The evenings check: `node sketches/evenings/check-evenings.js sketches/evenings/index.html` (about 10 s); `#peek-bridge` and `#peek-seed` on the sketch link show those spots up close.
+- The evenings sketch keeps one save for all its maps, so a republish keeps Tu's followers; each new map goes into the same file, and bumping `MAP_VER` clears that map's save. Never show a puzzle's answer before Tu plays it.
+- Branch: all work is on `dev/merge-heroes`; `main` is behind it, and merging to `main` is not decided. Canvas: https://claude.ai/artifact/73dix2PGsz2Y7BBDMNbzny, recipe in [design/HANDOFF.md](design/HANDOFF.md).

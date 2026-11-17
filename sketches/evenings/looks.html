@@ -1,0 +1,277 @@
+<title>Map 1 Looks</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+/* Layout: one column of three things to redraw; under each, its look options side by side at the real map size (30px squares).
+   Single dark look, the same night palette as the evenings sketch, so each option is judged in the colours it will be played in. */
+:root {
+  color-scheme: dark;
+  --night: #121726;
+  --panel: #1b2236;
+  --line: #2c3550;
+  --ink: #ece8da;
+  --muted: #9aa1b8;
+  --gold: #f2c14e;
+  --grass: #4c7744;
+  --grass-2: #527d49;
+  --water: #2d5a8c;
+  --water-2: #3a6aa0;
+  --f-display: "Baloo 2", "Trebuchet MS", system-ui, sans-serif;
+  --f-body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --tile: 30px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--night); color: var(--ink); font: 15px/1.45 var(--f-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 18px 40px;
+}
+main { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+h1 { font: 700 26px/1.1 var(--f-display); margin: 0; text-wrap: balance; }
+h2 { font: 700 19px/1.2 var(--f-display); margin: 0; text-wrap: balance; }
+p { margin: 0; max-width: 62ch; }
+.lead { color: var(--muted); }
+section { display: flex; flex-direction: column; gap: 12px; padding: 16px; background: var(--panel); border-radius: 12px; box-shadow: 0 0 0 1px var(--line); }
+.sub { font: 700 12px var(--f-body); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-top: 4px; }
+.opts { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 14px; }
+.opts.wide { grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); }
+figure { margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+figcaption { font-size: 13px; color: var(--muted); }
+figcaption b { color: var(--gold); font: 700 15px var(--f-display); margin-right: 4px; }
+.frame { background: #0e1220; border-radius: 8px; padding: 26px 0 10px; display: flex; justify-content: center; }
+
+/* a little piece of map */
+.scene { position: relative; display: grid; grid-auto-rows: var(--tile); }
+.t { position: relative; width: var(--tile); height: var(--tile); }
+.over { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; z-index: 2; }
+.tag { position: absolute; z-index: 4; transform: translate(-50%, -100%); white-space: nowrap;
+  font: 700 11px var(--f-body); color: #1b2236; background: var(--ink); padding: 2px 7px; border-radius: 9px;
+  box-shadow: 0 2px 0 rgba(0,0,0,.4); }
+.tag::after { content: ""; position: absolute; left: 50%; bottom: -4px; margin-left: -4px; border: 4px solid transparent; border-bottom: 0; border-top-color: var(--ink); }
+
+/* ---- today's tiles, copied from sketches/evenings/index.html ---- */
+.g-grass { background: var(--grass); }
+.g-grass.alt { background: var(--grass-2); }
+.g-water, .g-raised, .g-bridge {
+  background: repeating-linear-gradient(165deg, var(--water) 0 6px, var(--water-2) 6px 8px, var(--water) 8px 14px); background-size: 100% 28px; animation: lap 3s linear infinite; }
+@keyframes lap { from { background-position: 0 0; } to { background-position: 0 28px; } }
+@media (prefers-reduced-motion: reduce) { .g-water, .g-raised, .g-bridge { animation: none; } }
+.g-bramble { background:
+  radial-gradient(circle at 25% 30%, #8a7a3e 0 9%, transparent 10%),
+  radial-gradient(circle at 72% 62%, #8a7a3e 0 8%, transparent 9%),
+  radial-gradient(circle at 40% 78%, #6d5f2c 0 10%, transparent 11%),
+  repeating-linear-gradient(45deg, transparent 0 5px, rgba(40,30,10,.55) 5px 6px),
+  repeating-linear-gradient(-45deg, transparent 0 6px, rgba(40,30,10,.45) 6px 7px), #4f5a2a; }
+.g-ash { background: radial-gradient(circle at 30% 35%, #5a4a40 0 8%, transparent 9%), radial-gradient(circle at 70% 70%, #4a3e38 0 9%, transparent 10%), #3a3a3a; }
+.g-lone, .g-post, .g-seed { background: var(--grass); }
+.g-lone::before { content: ""; position: absolute; left: 40%; right: 40%; top: 50%; bottom: 6%; background: #5e3c1c; border-radius: 2px; }
+.g-lone::after { content: ""; position: absolute; inset: -8% 4% 30% 4%; border-radius: 50%; z-index: 1;
+  background: radial-gradient(circle at 38% 35%, #6fae5a 0 25%, #4c8a40 26% 70%, #3a6e32 71%); box-shadow: 0 3px 0 rgba(0,0,0,.35); }
+.g-seed::before { content: ""; position: absolute; inset: 18%; border-radius: 50%; background: radial-gradient(circle at 50% 45%, #6a4a2c, #4a321c 70%); box-shadow: inset 0 2px 0 rgba(0,0,0,.35); }
+.g-seed::after { content: ""; position: absolute; left: 41%; right: 41%; top: 36%; bottom: 40%; border-radius: 50% 50% 45% 45%; background: #e2c48a; box-shadow: 0 1px 0 #7a5a30; transform: rotate(18deg); }
+.g-post::before { content: ""; position: absolute; left: 38%; right: 38%; top: 10%; bottom: 10%; background: #8a5e34; border: 2px solid #4e3216; border-radius: 2px; }
+.g-post::after { content: ""; position: absolute; left: -10%; right: 50%; top: 22%; height: 2px; background: #d8c9a0; transform: rotate(-12deg); transform-origin: right; }
+.g-raised::before { content: ""; position: absolute; right: -4%; top: -40%; bottom: 10%; width: 26%; z-index: 2;
+  background: repeating-linear-gradient(0deg, #a07a52 0 6px, #6e5236 6px 8px); border: 2px solid #4e3216; border-radius: 2px; box-shadow: -4px 4px 0 rgba(0,0,0,.35); }
+.g-bridge::before { content: ""; position: absolute; inset: 15% 0; background: repeating-linear-gradient(90deg, #a07a52 0 7px, #6e5236 7px 8px); }
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- B: dry thorny bush, flat, inside its square -->
+    <symbol id="bushB" viewBox="0 0 30 30">
+      <circle cx="9" cy="10" r="7" fill="#8f7e36"/><circle cx="21" cy="9" r="6.5" fill="#a08c3c"/>
+      <circle cx="10" cy="21" r="7" fill="#a08c3c"/><circle cx="21" cy="21" r="7.5" fill="#8f7e36"/>
+      <circle cx="15" cy="15" r="6" fill="#b49e46"/>
+      <g fill="#cdb85e"><circle cx="7" cy="8" r="1.4"/><circle cx="19" cy="7" r="1.2"/><circle cx="13" cy="13" r="1.3"/><circle cx="23" cy="19" r="1.3"/><circle cx="8" cy="20" r="1.2"/></g>
+      <g stroke="#3a2610" stroke-width="1.2" stroke-linecap="round" fill="none">
+        <path d="M3 5 Q15 12 27 26"/><path d="M27 4 Q14 14 4 27"/><path d="M15 1 Q13 15 16 29"/>
+        <path d="M8 8 l-2.5 1 M10 10 l1 -2.6 M19 11 l2.6 0.5 M21 7 l-1 -2.4 M20 22 l2.4 -1 M22 24 l0.4 2.6 M9 22 l-2.5 -0.6 M11 19 l0.6 -2.5 M14 6 l-2.4 -0.8 M14 24 l2.5 0.8"/>
+      </g>
+    </symbol>
+    <!-- C: dry thorny bush, standing up out of its square with a shadow, like the lone tree -->
+    <symbol id="bushC" viewBox="0 0 30 42">
+      <ellipse cx="15" cy="38" rx="14.5" ry="4" fill="rgba(0,0,0,.38)"/>
+      <g stroke="#3a2610" stroke-width="1.4" stroke-linecap="round" fill="none">
+        <path d="M3 30 l-3 -1.5 M2 23 l-3.2 -2 M5 16 l-2.6 -3 M10 11 l-1.2 -3.4 M16 9 l0 -3.6 M21 11 l1.4 -3.2 M26 16 l2.8 -2.8 M28 23 l3.2 -1.8 M27 30 l3 -1"/>
+      </g>
+      <circle cx="8.5" cy="29" r="8" fill="#7e6e2e" stroke="#4e3e14" stroke-width="1"/>
+      <circle cx="21.5" cy="29" r="8" fill="#7e6e2e" stroke="#4e3e14" stroke-width="1"/>
+      <circle cx="15" cy="20" r="10" fill="#a08c3c" stroke="#4e3e14" stroke-width="1"/>
+      <circle cx="15" cy="30" r="7" fill="#8f7e36"/>
+      <g fill="#c4ad52"><ellipse cx="10" cy="15" rx="2.6" ry="1.4" transform="rotate(-30 10 15)"/><ellipse cx="19" cy="13" rx="2.4" ry="1.3" transform="rotate(25 19 13)"/>
+        <ellipse cx="5" cy="27" rx="2.2" ry="1.2" transform="rotate(-50 5 27)"/><ellipse cx="24" cy="26" rx="2.4" ry="1.2" transform="rotate(40 24 26)"/>
+        <ellipse cx="15" cy="23" rx="2.2" ry="1.2" transform="rotate(10 15 23)"/><ellipse cx="11" cy="32" rx="2" ry="1.1" transform="rotate(-20 11 32)"/></g>
+      <g stroke="#3a2610" stroke-width="1.2" stroke-linecap="round" fill="none">
+        <path d="M7 34 L12 19 M12 24 l-2.4 -1 M10 28 l2.4 0.4"/>
+        <path d="M22 34 L18 18 M18.8 22 l2.4 -1 M20 27 l-2.4 0.2"/>
+        <path d="M15 35 L15 26"/>
+      </g>
+    </symbol>
+    <!-- B: a planted seed, flat: a dug patch with furrows and a big seed in the middle -->
+    <symbol id="seedB" viewBox="0 0 30 30">
+      <rect x="3" y="4" width="24" height="22" rx="7" fill="#5e3e22"/>
+      <g stroke="#4a2e16" stroke-width="1.6" stroke-linecap="round"><path d="M6 9 H24 M6 21 H24"/></g>
+      <ellipse cx="15" cy="15" rx="5" ry="6.5" fill="#d29a52" stroke="#6e4a22" stroke-width="1.1"/>
+      <path d="M15 9 Q13 15 15 21" stroke="#8a5e2c" stroke-width="1" fill="none"/>
+      <ellipse cx="13" cy="12.5" rx="1.4" ry="2.4" fill="#f0c888"/>
+    </symbol>
+    <!-- C: a seed half buried in a dry, cracked mound, standing up with a shadow -->
+    <symbol id="seedC" viewBox="0 0 30 38">
+      <ellipse cx="15" cy="33" rx="13.5" ry="4" fill="rgba(0,0,0,.35)"/>
+      <path d="M2 32 Q15 15 28 32 Z" fill="#7a5232" stroke="#4a2e16" stroke-width="1"/>
+      <g stroke="#3e2410" stroke-width=".9" fill="none" stroke-linecap="round"><path d="M5 30 l3 -3 l-1 -2 M24 29 l-3 -2 l1 -2.5 M10 31 l2 -2"/></g>
+      <ellipse cx="15" cy="19" rx="6" ry="8" fill="#d8a056" stroke="#6e4a22" stroke-width="1.2"/>
+      <path d="M15 11 Q12.5 19 15 27" stroke="#8a5e2c" stroke-width="1.1" fill="none"/>
+      <ellipse cx="12.6" cy="16" rx="1.6" ry="3" fill="#f3d096"/>
+      <path d="M4 30 Q15 22 26 30 Q15 33.5 4 30 Z" fill="#8a603c"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main>
+  <header style="display:flex;flex-direction:column;gap:8px">
+    <h1>Map 1 looks</h1>
+    <p class="lead">Three things on map 1 didn't look like what they are. Each one is drawn four ways below, at the size it has on the map, next to the lone tree you could read fine. Pick a letter for each, or one letter for all three.</p>
+    <p class="lead"><b style="color:var(--gold)">A</b> today &nbsp;·&nbsp; <b style="color:var(--gold)">B</b> a flat picture inside its square &nbsp;·&nbsp; <b style="color:var(--gold)">C</b> stands up out of its square with a shadow, like the tree &nbsp;·&nbsp; <b style="color:var(--gold)">D</b> C, plus its name the first time you see it</p>
+  </header>
+
+  <section>
+    <h2>Dry thorny bushes</h2>
+    <p class="lead">They block the way. Fire burns them to ash.</p>
+    <div class="opts" id="bushes"></div>
+  </section>
+
+  <section>
+    <h2>A seed in the ground</h2>
+    <p class="lead">Rain on it grows a tree.</p>
+    <div class="opts" id="seed"></div>
+  </section>
+
+  <section>
+    <h2>The bridge, pulled up and tied to a post</h2>
+    <p class="lead">A rope round the post holds the bridge up on the far bank. Burn the post and the bridge drops across the river.</p>
+    <div class="sub">Pulled up</div>
+    <div class="opts wide" id="cross"></div>
+    <div class="sub">After the post burns</div>
+    <div class="opts wide" id="down"></div>
+  </section>
+</main>
+
+<script>
+const T = 30;
+const OPTS = [
+  ["A", "Today."],
+  ["B", "A flat picture inside its square."],
+  ["C", "Stands up out of its square, with a shadow, like the tree."],
+  ["D", "C, plus its name the first time you see it."],
+];
+// map pieces: . grass  T lone tree  % bushes  s seed  ~ water  Y post  Z bridge pulled up  j bridge down  - ash
+const SCENES = {
+  bushes: { map: [".....", "T%%%.", "....."], tags: [[2.5, 1, "dry thorny bushes"]] },
+  seed:   { map: [".....", "T.s..", "....."], tags: [[2.5, 1, "a seed"]] },
+  cross:  { map: ["..~~..", "..Y~..", "..ZZ..", "..~~.."], tags: [[2.55, 0.15, "rope post"], [0.9, 1.2, "pulled-up bridge"]] },
+  down:   { map: ["..~~..", "..-~..", "..jj..", "..~~.."], tags: [] },
+};
+const TODAY = { ".": "g-grass", T: "g-lone", "%": "g-bramble", s: "g-seed", "~": "g-water", Y: "g-post", Z: "g-raised", j: "g-bridge", "-": "g-ash" };
+
+// planks running across a span, for the bridge
+function planks(x0, y0, w, h, across) {
+  let s = `<rect x="${x0}" y="${y0}" width="${w}" height="${h}" rx="2" fill="#a07a52" stroke="#4e3216" stroke-width="1.5"/>`;
+  if (across) for (let x = x0 + 6; x < x0 + w - 2; x += 6) s += `<line x1="${x}" y1="${y0 + 1}" x2="${x}" y2="${y0 + h - 1}" stroke="#6e5236" stroke-width="1.2"/>`;
+  else for (let y = y0 + 6; y < y0 + h - 2; y += 6) s += `<line x1="${x0 + 1}" y1="${y}" x2="${x0 + w - 1}" y2="${y}" stroke="#6e5236" stroke-width="1.2"/>`;
+  return s;
+}
+// the near-bank end of the bridge: two stubby posts and a board, so you can see where the bridge lands
+const landing = `<rect x="120" y="66" width="12" height="18" fill="#8a6440" stroke="#4e3216" stroke-width="1.2"/>
+  <circle cx="123" cy="64" r="3" fill="#6e4a26" stroke="#3e2410"/><circle cx="123" cy="87" r="3" fill="#6e4a26" stroke="#3e2410"/>`;
+
+function crossOverlay(opt, down) {
+  // a dirt path on both banks that runs up to the river and stops: something should cross here
+  let s = `<rect x="0" y="68" width="62" height="14" fill="#8a7350"/><rect x="118" y="68" width="62" height="14" fill="#8a7350"/>
+    <path d="M0 68 H62 M0 82 H62 M118 68 H180 M118 82 H180" stroke="#6e5a3c" stroke-width="1.2"/>`;
+  if (down) {
+    // the bridge lying across the river, with rails; the post is a burnt stump
+    s += `<ellipse cx="60" cy="88" rx="32" ry="3" fill="rgba(0,0,0,.3)"/>`;
+    s += planks(56, 64, 70, 22, true);
+    s += `<line x1="56" y1="65" x2="126" y2="65" stroke="#4e3216" stroke-width="2.4"/><line x1="56" y1="85" x2="126" y2="85" stroke="#4e3216" stroke-width="2.4"/>`;
+    s += `<rect x="73" y="40" width="8" height="10" rx="1.5" fill="#2a2420" stroke="#120e0c"/><ellipse cx="77" cy="51" rx="7" ry="2" fill="none" stroke="#9cc0e0" stroke-opacity=".5"/>`;
+    s += landing;
+    return s;
+  }
+  if (opt === "B") {
+    // flat: the bridge seen from above, tipped up so it looks short, with a long shadow on the water
+    s += `<polygon points="66,64 102,70 102,82 66,86" fill="rgba(0,0,0,.35)"/>`;
+    s += planks(54, 62, 14, 26, false);
+    s += `<circle cx="77" cy="45" r="7" fill="#9a6a3c" stroke="#4e3216" stroke-width="1.4"/><circle cx="77" cy="45" r="3.5" fill="none" stroke="#6e4a26"/>`;
+    s += `<circle cx="77" cy="45" r="8.6" fill="none" stroke="#d8c9a0" stroke-width="2" stroke-dasharray="3 2"/>`;
+    s += `<line x1="68" y1="64" x2="72" y2="50" stroke="#d8c9a0" stroke-width="1.6"/>`;
+    s += landing;
+    return s;
+  }
+  // C and D: the bridge is hinged on the far bank and lifted at a slant, its free end held up in the air by a rope
+  // to a tall post; a dark shadow on the water shows where it would lie
+  s += `<rect x="62" y="66" width="56" height="18" rx="2" fill="rgba(0,0,0,.34)"/>`;
+  s += `<ellipse cx="80" cy="56" rx="9" ry="2.6" fill="none" stroke="#9cc0e0" stroke-opacity=".6"/>`;
+  s += `<rect x="75" y="10" width="10" height="46" rx="2" fill="#8a5e34" stroke="#4e3216" stroke-width="1.5"/>`;
+  s += `<ellipse cx="80" cy="10" rx="5" ry="2" fill="#b08350" stroke="#4e3216"/>`;
+  for (const y of [16, 20, 24]) s += `<path d="M74 ${y + 2} L86 ${y}" stroke="#e2d4a8" stroke-width="2.4" stroke-linecap="round"/>`;
+  s += `<g transform="translate(60 75) rotate(-30)">`;
+  s += planks(0, -11, 54, 22, true);
+  s += `<line x1="0" y1="-11" x2="54" y2="-11" stroke="#4e3216" stroke-width="2.6"/><line x1="0" y1="11" x2="54" y2="11" stroke="#4e3216" stroke-width="2.6"/>`;
+  for (const x of [8, 26, 44]) s += `<rect x="${x}" y="-14" width="3" height="5" fill="#4e3216"/><rect x="${x}" y="9" width="3" height="5" fill="#4e3216"/>`;
+  s += `</g>`;
+  s += `<circle cx="60" cy="75" r="3" fill="#3e2410"/>`;
+  s += `<path d="M106 48 Q100 30 85 20" stroke="#e2d4a8" stroke-width="1.8" fill="none"/>`;
+  s += landing;
+  return s;
+}
+
+function scene(name, opt) {
+  const sc = SCENES[name], map = sc.map, W = map[0].length, H = map.length;
+  const el = document.createElement("div");
+  el.className = "scene";
+  el.style.gridTemplateColumns = `repeat(${W}, var(--tile))`;
+  let over = "";
+  map.forEach((row, y) => [...row].forEach((ch, x) => {
+    const t = document.createElement("div");
+    let cls = TODAY[ch];
+    if (opt !== "A" && "%sYZj-".includes(ch)) cls = (ch === "-" || ch === "Y" || ch === "Z" || ch === "j") ? "g-water" : "g-grass";
+    if (cls === "g-grass" && (x * 13 + y * 7 + x * y) % 7 === 0) cls += " alt";   // the same grass pattern as the map
+    t.className = "t " + cls;
+    el.appendChild(t);
+    if (opt === "A") return;
+    const kind = opt === "B" ? "B" : "C";
+    if (ch === "%") over += kind === "B" ? `<use href="#bushB" x="${x * T}" y="${y * T}" width="30" height="30"/>` : `<use href="#bushC" x="${x * T}" y="${y * T - 12}" width="30" height="42"/>`;
+    if (ch === "s") over += kind === "B" ? `<use href="#seedB" x="${x * T}" y="${y * T}" width="30" height="30"/>` : `<use href="#seedC" x="${x * T - 3}" y="${y * T - 14}" width="36" height="44"/>`;
+  }));
+  if (opt !== "A" && (name === "cross" || name === "down")) over += crossOverlay(opt, name === "down");
+  if (over) {
+    const svg = `<svg class="over" width="${W * T}" height="${H * T}" viewBox="0 0 ${W * T} ${H * T}">${over}</svg>`;
+    el.insertAdjacentHTML("beforeend", svg);
+  }
+  if (opt === "D") for (const [x, y, text] of sc.tags) {
+    const tag = document.createElement("span");
+    tag.className = "tag"; tag.textContent = text;
+    tag.style.left = `${x * T}px`; tag.style.top = `${y * T - 6}px`;
+    el.appendChild(tag);
+  }
+  return el;
+}
+
+for (const name of Object.keys(SCENES)) {
+  const box = document.getElementById(name);
+  for (const [opt, line] of OPTS) {
+    if (name === "down" && opt === "D") continue;   // D only adds names; the dropped bridge looks the same as C
+    const fig = document.createElement("figure");
+    const frame = document.createElement("div");
+    frame.className = "frame";
+    frame.appendChild(scene(name, opt));
+    const cap = document.createElement("figcaption");
+    cap.innerHTML = `<b>${opt}</b>${name === "down" && opt === "C" ? "C and D." : line}`;
+    fig.append(frame, cap);
+    box.appendChild(fig);
+  }
+}
+</script>

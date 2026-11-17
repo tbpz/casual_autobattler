@@ -22,6 +22,122 @@
 
 ---
 
+## [2026-11-17] [workflow] The picture of the whole masterpiece starts from real games Tu reacts to, not from written guesses
+
+- **Decision:**
+  - Tu watches the store page video of each game below on his phone, about 2 minutes each, in a later session.
+  - For each he answers only "Would I want to play this tonight? yes / no", with no reasons and no judging whether it fits the project.
+  - He adds any other game that comes to mind while watching.
+  - The list: Stardew Valley, Alba: A Wildlife Adventure, Monument Valley, Sky: Children of the Light, Oceanhorn, Botworld Adventure, Slay the Spire, Townscaper.
+  - For each "yes", Claude then asks what in the video made him say yes; the picture of the masterpiece starts as "like this game, but with…".
+- **Why:**
+  - Claude's three written first-evening guesses (a seasonal valley, a hero's road, an island brought back to life) gave nothing: "Nothing trigger me. I have a hard time even imagine the game you are describing" (MISTAKES 2026-11-17 #2).
+  - Tu can picture a real game at once; reacting is easier than imagining.
+  - Tu: "log that in decision and state. I will do that in another sesion"
+- **Replaces:**
+  - The three written guesses as a way to picture the whole.
+
+## [2026-11-17] [workflow] Tu's lost belief comes from having no picture of the whole masterpiece; improving one idea step by step doesn't give one
+
+- **Decision:**
+  - Of three possible causes, Tu picked: he can't picture the whole masterpiece yet, so no step feels like getting closer.
+  - Picking one idea and improving it bit by bit was meant to lead there; the more rounds he does, the less he believes it will.
+  - The other two causes (this round only fixed what was broken; his plays spent finding Claude's mistakes) were not picked.
+- **Why:**
+  - Tu: "2, I can't picture the whole masterpiece yet."
+  - Tu: "I initially thought picking an idea and work on improving it can gradually get me there. But the more I do it, the more I feel less confident. It feel like I'm forever tuning on a thing that doesn't work"
+- **Replaces:**
+  - Nothing yet; how to get a picture of the whole is not decided.
+
+## [2026-11-17] [game] A seed is drawn with a little bud coming out of it
+
+- **Decision:**
+  - The seed on the map shows a tiny bud growing out of it, so it reads as something that can grow.
+  - The plain golden seed and the acorn are both dropped.
+- **Why:**
+  - Tu on the small plain seed: "the seed looks like a golden egg."
+  - Tu on the acorn: "it makes me feel like it can not grow at all. How about a seed with a little bud coming out of it?"
+- **Replaces:**
+  - Nothing logged; the earlier seed drawings were never decisions.
+
+## [2026-11-17] [game] Things on the map keep their real-life sizes next to each other
+
+- **Decision:**
+  - A bush is drawn clearly smaller than a grown tree, and a seed much smaller than a bush.
+  - The rope post is no taller than a tree.
+- **Why:**
+  - Tu: "Right now the size doesn't look realistic. A bush has the same size with a grown up tree as well as a seed on the ground."
+- **Replaces:**
+  - The sizes in the look C entry below; the standing-up look and shadow stay.
+
+## [2026-11-17] [game] Things to use stand up out of their square with a shadow; no name labels on the map
+
+- **Decision:**
+  - Tu picked look C for all three on the map 1 looks page: the bushes, the seed and the pulled-up bridge stand up out of their square with a shadow, like the lone tree.
+  - The bridge crossing gets a dirt path on both banks that stops at the river, and the bridge is drawn tilted up, tied by a rope to the post.
+  - No name label on the map (look D), not even the first time a thing is seen.
+- **Why:**
+  - Tu: "A 3D-like with shadow can describe an object more accurately than a pure flat image."
+  - Tu: "Adding text is too obvious and can make user pay more attention to that object than they need which also ruin the puzzle solving exp."
+- **Replaces:**
+  - The flat in-square looks of brambles, seed, rope post and pulled-up bridge in the evenings sketch.
+
+## [2026-11-17] [game] Everything I can use looks like what it is, so I can guess what it does
+
+- **Decision:**
+  - This joins the verified list under pillar C as a quality standard every map is checked against.
+  - Proof: the reworked map 1, where unrecognisable things turned every solve into luck or ruling things out.
+- **Why:**
+  - Tu: "In Zelda BotW, it's all well-designed in look so I know which one is which."
+  - Tu picked "Yes, add it".
+- **Replaces:**
+  - Nothing.
+
+## [2026-11-17] [game] The third try is map 1 again, with new pictures
+
+- **Decision:**
+  - The last try of the 5-evenings tuning target is the same map 1 layout and puzzles, with things redrawn to look like what they are.
+  - Map 2 is not built until this try is played.
+- **Why:**
+  - Tu picked "Map 1 again" over a new map 2, knowing he already knows map 1's answers.
+- **Replaces:**
+  - Nothing.
+
+## [2026-11-17] [game] The missing smart moment is mostly the pictures; the third try waits until Tu can tell what each thing is
+
+- **Decision:**
+  - The main cause of no smart moment on the reworked map 1 is that the things to use did not look like what they are.
+  - The rules themselves made sense to Tu once he was told what each thing was; fire burning bushes is easy to understand.
+  - The tree looked like a tree; the brambles, seed, rope post and pulled-up bridge did not.
+  - The third try of the 5-evenings tuning target comes only after each thing to use can be recognised by looking.
+- **Why:**
+  - Tu: "mostly A, fire burned the bushes is understanable. But I don't even know it's a bushed. With a tree I have no problem."
+  - Tu: "If you describe what it is, then what I have done seems make sense to me but that's the sequence. We would try again after I know what it is."
+- **Replaces:**
+  - Nothing.
+
+## [2026-11-17] [game] Reworked map 1 played: something new, but no next-map pull and no smart moment, because things don't look like what they are
+
+- **Decision:**
+  - Tu played the reworked map 1 once, to the end: something new, yes; wanted the next map, no; smart moment, no.
+  - This is try 2 of 3 for the tuning target "A new map each evening, about 10 minutes, still has something new on evening 5".
+  - Tu solved every puzzle, but by luck or by ruling things out, not by understanding; that gives no smart moment.
+  - The brambles, the seed, the pulled-up bridge and the rope post did not look like what they are, even after he finished.
+  - A beaver chewing a tree and a bridge appearing did not match what Tu knows a beaver does.
+- **Map 1's hidden rules (Claude's pick, kept secret until now):**
+  - Thornmouse: burn the brambles in front of its nest.
+  - Highhorn: rain on the seed under the east cliff grows a tree; chew it and it leans on the cliff to climb.
+  - Cliffowl: burn the brambles under the middle cliff, then chew the lone tree there so it leans on the cliff.
+  - Lilyfrog: chew the lone tree into a log path, blow the cloud onto the seed so it grows, chew that tree into a second path.
+  - Embermoth: chew the tree by the river into logs on land, light them, and the wind carries sparks over the water to burn the rope post; the bridge drops.
+  - Moonstag: burn the brambles, rain the seed past the bridge into a tree, chew it down across the water.
+- **Why:**
+  - Tu: "I feel how I discover the answer is only luck or because the game restrict where I should pay attention to the mimnimum."
+  - Tu: "In Zelda BotW, it's all well-designed in look so I know which one is which."
+  - Tu: "if it got any harder then I couldn't imagine anything."
+- **Replaces:**
+  - Nothing.
+
 ## [2026-11-10] [game] Map 1 is reworked and replayed fresh before map 2; about 10 minutes a map is fine
 
 - **Decision:**
