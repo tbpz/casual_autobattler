@@ -2,7 +2,7 @@
 
 > **What this file is:** where the project stands right now, and what to do next. Present tense only.
 > **Read this first** in every session. Layer 1 ends at the rule — that's the 60-second read. Layer 2 is the working index.
-> **Last synced:** 2026-11-17
+> **Last synced:** 2026-12-16
 
 ## What this is
 
@@ -18,18 +18,19 @@ The search for what Tu's masterpiece game looks like, made for Tu first.
 > **"I can see a place I can't reach yet, and I want to find the way there."**
 
 - Four map lines are verified: map discovery pulls Tu to finish a sitting, a find is worth having when it changes how he moves, a find is fun when using it needs a new idea, and everything he can use looks like what it is.
-- **Coming back** is tested as five different maps, one per evening, about 10 minutes each; creatures Tu catches follow him to the next map.
-- Tu cannot yet picture his whole masterpiece, and has lost belief that improving one idea step by step gets there (DECISIONS 2026-11-17).
+- Tu cannot yet picture his whole masterpiece, and improving one idea step by step has not got him there (DECISIONS 2026-11-17).
+- A bigger map or more kinds of puzzle is not the fix for the sketches feeling not good enough (DECISIONS 2026-12-16).
 
 ## Where it stands
 
-The map sketch keeps getting better, but Tu feels empty because he has no picture of the whole game it belongs to. The next step is finding that picture by reacting to real games, not by reading written guesses. Map 1 of the evenings sketch is redrawn, ready on the sketch page, and not yet replayed.
+The map sketch is paused: map 1 is redrawn but not replayed, and map 2 is not built. Tu is finding the picture of the whole game by reacting to real games and to real moments from the games he calls masterpieces. Nothing new is built until that picture names what the sketches are missing.
 
 ## Next up
 
 1. **Tu watches the store videos of the eight games** listed in DECISIONS 2026-11-17 and answers "Would I want to play this tonight? yes / no" for each, adding any other game that comes to mind.
 2. **For each yes, Claude asks what in the video made him say yes**, one game at a time; the picture starts as "like this game, but with…".
-3. Decide with Tu what the picture means for the map sketch and the map 1 replay.
+3. **Collect real moments from Tu's masterpieces**, any game, no judging while collecting, then sort them by shape (`CLAUDE.md`, "Helping Tu remember a game moment").
+4. **Pick the next sketch from the picture**, not from more map or more puzzle kinds.
 
 ---
 
@@ -42,9 +43,11 @@ The map sketch keeps getting better, but Tu feels empty because he has no pictur
 | Map sketch 5 | played-verified (moves bet passed; still plain) | `sketches/map-5/index.html` |
 | Map sketches 6 and 7 | played; idea bet tries 1 and 2, not passes | `sketches/map-6/`, `sketches/map-7/` |
 | Map sketch 8 | played-verified (idea bet passed; a little plain) | `sketches/map-8/index.html` |
-| Evenings sketch, map 1 (reworked, redrawn) | batch-verified, browser-checked, not replayed; tuning try 3 of 3 | `sketches/evenings/index.html` |
+| Evenings sketch, map 1 (reworked, redrawn) | batch-verified, browser-checked, not replayed; paused at tuning try 3 of 3 | `sketches/evenings/index.html` |
 | Map 1 looks page | Tu picked C; not published anywhere now | `sketches/evenings/looks.html` |
-| Evenings sketch, maps 2 to 5 | not started | — |
+| Evenings sketch, maps 2 to 5 | not started; paused | — |
+| Store-video reactions to the eight games | not started | — |
+| Moments from Tu's masterpieces | not started | — |
 | The prototype as a whole: not built on, kept as it is | built | `prototype/`, `prototype/COMMANDS.md` |
 
 ## Bets
@@ -53,8 +56,7 @@ The objective, the setup, the three pillars, the verified list, the bets in test
 
 ## Open questions
 
-- Does the map 1 replay wait until Tu has a picture of the whole game? Claude suggested waiting; Tu has not decided.
-- What sketch or game can test "less to keep in my head"? Waits until the evenings sketch passes or runs out of tries.
+- Which comes first, the store videos or the masterpiece moments? Both feed the picture; Tu has not picked an order.
 
 ## How to work here
 

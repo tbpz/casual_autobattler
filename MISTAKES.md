@@ -16,6 +16,34 @@
 
 ---
 
+### [2026-12-16 #2] Said a game's mood must be its own; lonely moods came long before HK
+
+- **Said:** in the corrected answer, "the world and its mood" are what must be a game's own.
+- **Actually:** a mood is a kind of thing, like a mechanic, and kinds are all borrowed: Metroid,
+  Ico, Shadow of the Colossus and Dark Souls were lonely before HK. Only the concrete things (these
+  places, these creatures, this art) are a game's own.
+- **Caught by:** Tu ("even the mood is not really something unique, isn't it?").
+- **Why:** same as #1: I moved the "unique" label to the next layer down instead of asking whether
+  any named kind of thing can be unique.
+- **Tag:** stated as fact without checking
+
+---
+
+### [2026-12-16 #1] Said each masterpiece has one signature idea no earlier game had
+
+- **Said:** every masterpiece on Tu's list has "one signature idea" that "gives a feeling the older
+  games didn't", e.g. Hollow Knight's "lost until you find the mapmaker".
+- **Actually:** almost every one of those ideas existed before: maps found per area in Zelda (1986)
+  and Super Metroid's map rooms, no map at all in Metroid and Dark Souls, monster recruiting in
+  Dragon Quest V and Megami Tensei, world-runs-on-rules in immersive sims. What is new is the
+  combination aimed at one feeling, the execution, and the world, not a never-seen mechanic.
+- **Caught by:** Tu ("is it really before HK no one make any game that use its signature?").
+- **Why:** I fitted the examples to a neat three-layer framework instead of checking each claimed
+  signature against earlier games.
+- **Tag:** stated as fact without checking
+
+---
+
 ### [2026-11-17 #2] Wrote the three masterpiece guesses as text, when Tu judges by seeing
 
 - **Said:** three half-page stories of a "first evening" would give Tu a picture of his whole masterpiece.

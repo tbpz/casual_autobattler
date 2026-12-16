@@ -22,6 +22,19 @@
 
 ---
 
+## [2026-12-16] [game] Map building pauses; more map or more kinds of puzzle will not fix "not good enough"
+
+- **Decision:**
+  - Map 2 of the evenings sketch is not built for now; the sketch waits as it is.
+  - A bigger map or more kinds of puzzle is not the fix for the sketches feeling not good enough.
+  - Tu goes back to finding what he wants before the next sketch is built.
+- **Why:**
+  - Tu: "I've already played test the game before. And it still feels not good enough."
+  - Tu: "My guts feeling tell me that expand the map more or create more kind of puzzle can't help."
+  - Tu: "That's why I'm returning to find what I want now".
+- **Replaces:**
+  - Nothing is overturned: the verified map lines stay, and the evenings tuning target stays open but paused, its third try unplayed.
+
 ## [2026-11-17] [workflow] The picture of the whole masterpiece starts from real games Tu reacts to, not from written guesses
 
 - **Decision:**
