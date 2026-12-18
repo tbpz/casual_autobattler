@@ -55,7 +55,7 @@ The objective, the seed, the setup, the verified list, the bets in test order, t
 ## Open questions
 
 - There are no pillars; Claude proposes some after the companions and fight sketches are played, from what Tu felt. Tu's call.
-- `main` and the live GitHub Pages site still carry the prototype; merging `dev/merge-heroes` into `main` is not decided.
+- The old GitHub Pages site may still show the prototype; it is not removed by anything in this repo.
 
 ## How to work here
 
@@ -65,4 +65,4 @@ The objective, the seed, the setup, the verified list, the bets in test order, t
 - A sketch is one self-contained `index.html` under `sketches/`, published to the one sketch page (`CLAUDE.md`, "Publishing sketches"), never over a sketch Tu has not played. Look, motion and tap options go on an options page (`sketch-options` skill).
 - The companions check: `node sketches/companions/check-companions.js sketches/companions/index.html` (about 1 s); the evenings one is `sketches/evenings/check-evenings.js` (about 10 s). Dev-only links on a sketch file: `#peek-pick`, `#peek-F`/`-G`/`-D`, `#peek-all`, with `@x,y`, `~K` and `mod=` to set up a spot for a screenshot.
 - Each sketch keeps its own save key, and bumping `MAP_VER` clears that sketch's save. Never show a puzzle's answer before Tu plays it, in a reply, in STATE or in a plan he has to read.
-- Branch: all work is on `dev/merge-heroes`; `main` is behind it.
+- Branch: all work is on `main`, pushed to GitHub (`tbpz/casual_autobattler`).

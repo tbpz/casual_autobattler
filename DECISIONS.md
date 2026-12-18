@@ -24,6 +24,19 @@
 
 ---
 
+## [2026-12-18] [workflow] Work now lives on main; the dev/merge-heroes branch is deleted
+
+- **Decision:**
+  - `main` is now the one branch; it was fast-forwarded to the tip of `dev/merge-heroes`, so no history was rewritten.
+  - `dev/merge-heroes` is deleted, locally and on GitHub.
+  - Other old branches (`dev/parallel`, `claude/term-explainers-frame9`) are untouched.
+- **Why:**
+  - Tu: "remove the branch and push again. I want it to be main now."
+  - The prototype that `main` carried is dropped (DECISIONS 2026-12-18), so nothing on `main` needs protecting.
+- **Replaces:**
+  - Settles "merging to `main` is not decided" in STATE.
+  - The GitHub Pages deploy file went with the prototype; the already-deployed page is not removed by this.
+
 ## [2026-12-18] [game] The pillars are removed; the verified list is rebuilt from the map lines and what is true about Tu
 
 - **Decision:**
