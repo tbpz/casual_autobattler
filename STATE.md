@@ -50,11 +50,11 @@ The seed is chosen and the old prototype is gone, so every sketch now tests a pi
 
 ## Bets
 
-The objective, the seed, the setup, the three pillars, the verified list, the bets in test order, the tuning targets and the parked lines live in [BETS.html](BETS.html) (open it in a browser); click a line there for the few questions to answer afterwards.
+The objective, the seed, the setup, the verified list, the bets in test order, the tuning targets and the parked lines live in [BETS.html](BETS.html) (open it in a browser); click a line there for the few questions to answer afterwards.
 
 ## Open questions
 
-- Pillar A's wording ("It blew up bigger than I expected") and pillar B's name ("The run") come from the dropped prototype: keep, reword or replace? Tu's call.
+- There are no pillars; Claude proposes some after the companions and fight sketches are played, from what Tu felt. Tu's call.
 - `main` and the live GitHub Pages site still carry the prototype; merging `dev/merge-heroes` into `main` is not decided.
 
 ## How to work here

@@ -11,6 +11,7 @@
 > Entry format: `## [YYYY-MM-DD] [game|workflow] Title` → **Decision** / **Why** / **Replaces**.
 >
 > **Dropped systems** (a hit on one of these is history, not live rationale; the list is not exhaustive, and unlike entries it is edited in place):
+> - The pillars A to D, removed 2026-12-18: [the removing entry](#2026-12-18-game-the-pillars-are-removed-the-verified-list-is-rebuilt-from-the-map-lines-and-what-is-true-about-tu). Older entries that cite a pillar are history.
 > - The whole roguelike autobattler prototype (squads, chains, runes, armies, runs, the design canvas), dropped 2026-12-18: [the dropping entry](#2026-12-18-game-the-roguelike-autobattler-prototype-is-dropped-the-map-discovery-sketches-are-the-project). Every entry below that rests on it is history.
 > - Merge heroes, dropped 2026-10-23: [the dropping entry](#2026-10-23-game-merge-heroes-are-dropped-variety-that-arrives-late-and-by-luck-is-not-a-new-hero-or-weapon). It overturns the entries of 2026-10-19, 2026-10-20 and 2026-10-21 that rest on merge heroes.
 > - Six named heroes and the 5-fight run, replaced 2026-09-23: [three roles and a 20-round run](#2026-09-23-game-three-roles-and-a-20-round-run-replace-six-named-heroes-and-a-5-fight-run).
@@ -22,6 +23,22 @@
 > - The post-win round summary screen, dropped 2026-10-16: [entry](#2026-10-16-game-the-post-win-round-summary-screen-is-dropped).
 
 ---
+
+## [2026-12-18] [game] The pillars are removed; the verified list is rebuilt from the map lines and what is true about Tu
+
+- **Decision:**
+  - All four pillars are removed from `BETS.html`: the fight moment, my choices, coming back, and the parked pick-up-and-play.
+  - The verified list becomes one flat list, and bets no longer carry a pillar tag.
+  - New pillars come later, proposed from what Tu felt playing the companions and fight sketches; adding them is Tu's call.
+  - Overturned verified lines: the big payoff is rare; spectacle only when the payoff is real; every HP loss has a visible actor and cause; RNG alone fails "claim as mine"; a real decision brings new options; watching with no real choice reads as idle.
+  - Removed with parked pillar D: "A term is explained where the player first meets it" and "a first-time player reads the game unprompted".
+  - Kept, unchanged: the five map lines, and what is true about Tu (chance alone stops holding him; a solved build stays solved; runs or no runs; a fun fight moment alone; he stays while new things are left to find).
+- **Why:**
+  - Tu: "Remove these pillar. With the new genre it seems I need to re-build from scratches."
+  - Tu chose all four pillars, new ones later from play, and dropping the six old lines too.
+  - The pillars came from the dropped prototype (DECISIONS 2026-12-18).
+- **Replaces:**
+  - Overturns the pillar entries and the six verified lines above; the "Dropped systems" list in the header names this entry.
 
 ## [2026-12-18] [workflow] Look, motion and tap options are drawn as a page on the sketch link; the design canvas, CHEATSHEET and REFERENCE are retired
 

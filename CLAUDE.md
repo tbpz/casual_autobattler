@@ -2,7 +2,7 @@
 
 This project is Tu's search for his masterpiece game, built as small map-discovery sketches under `sketches/`. The roguelike autobattler prototype was dropped on 2026-12-18; its history lives in git and in the older `DECISIONS.md` entries. The design context lives in four files with **different rules**:
 
-- **[BETS.html](BETS.html)** — the objective (what every line serves: Tu finishes a sitting and comes back for another), the seed (the one idea every bet and sketch serves, held fixed until its stated date; not a bet), the setup (the fixed base every bet must fit: mobile, simple and relaxing; not bets), then the bets and tuning targets, under three pillars (what the game must be great at; pillar D is parked at the bottom until other players count). It is an HTML page (open it in a browser) so each open line can fold open to its test questions. The verified list is the game's quality standard, grouped by pillar; below it, the bets (choices of what the game is about, in test order) and the tuning targets (goals, in work order), each tagged with its pillar. The objective is neither a bet nor a tuning target. One line each, no explanation. Every verified line carries a proof link to the DECISIONS entry that settled it. Carries a `Last updated` line.
+- **[BETS.html](BETS.html)** — the objective (what every line serves: Tu finishes a sitting and comes back for another), the seed (the one idea every bet and sketch serves, held fixed until its stated date; not a bet), the setup (the fixed base every bet must fit: mobile, simple and relaxing; not bets), then the bets and tuning targets. There are no pillars for now (removed 2026-12-18). It is an HTML page (open it in a browser) so each open line can fold open to its test questions. The verified list is the game's quality standard, one flat list; below it, the bets (choices of what the game is about, in test order) and the tuning targets (goals, in work order). The objective and the seed are neither a bet nor a tuning target. One line each, no explanation. Every verified line carries a proof link to the DECISIONS entry that settled it. Carries a `Last updated` line.
 - **[STATE.md](STATE.md)** — what is true *right now*, and what to do next. Present tense. Rewritten wholesale, never appended to. Two layers: layer 1 (above the rule) is a 60-second re-orientation read; layer 2 is the working index of status, open questions, and pointers. Bets live in BETS.html, not here.
 - **[DECISIONS.md](DECISIONS.md)** — the append-only history of decisions and their rationale. Dated, newest at top. Never edited or deleted, only added to.
 - **[MISTAKES.md](MISTAKES.md)** — the append-only log of times I stated something and had to reverse it (see "When I make a mistake").
@@ -55,7 +55,7 @@ Before writing any code for it:
    a UI feeling — it asks what he felt, not which look he wants.
 2. **Offer 2–3 possible causes**, each with the cheapest way to tell them apart — often a replay,
    an `export` file, a batch number or a throwaway probe, not a build.
-3. **Tie it to the bet:** say which pillar in `BETS.html` and which bet or tuning target (or open question in
+3. **Tie it to the bet:** say which bet or tuning target in `BETS.html` (or open question in
    `STATE.md`) this serves, and which verified bet the fix could break. If it serves none, say so
    plainly — it may be widening the game, not deepening it.
 4. **Build only after he picks a cause**, and say up front how we'll know it worked (his replay, a
@@ -126,7 +126,7 @@ Update `BETS.html` in the same change as the DECISIONS entry that settles a bet 
   its own. A new line is sorted by this test, and the sort is proposed to Tu, never decided silently.
 - A line is **verified** only by Tu's play, a played test, or a measurement, and every verified line
   carries a proof link to the DECISIONS entry. No entry, no verified line.
-- A bet or tuning target that passes moves to the verified list, under its pillar, with its link.
+- A bet or tuning target that passes moves to the verified list with its link.
 - **A bet** is tuned only until its test is fair (the thing happens, it shows, nothing broken hides
   it; check with numbers before Tu plays), then played once. It is dropped, and we go the other way,
   when it fails a fair test, cannot reach one in 3 tries, or what it rests on goes away. A bug,
@@ -137,10 +137,11 @@ Update `BETS.html` in the same change as the DECISIONS entry that settles a bet 
 - **Order:** bets are ranked by what rides on them, how unsure we are and how cheap the test is.
   Tuning takes its place from the bet it serves: tuning that makes a bet's test fair comes just
   before it, tuning under an unverified bet waits, tuning that blocks every test jumps the queue.
-- A new line names its pillar and is tagged. One that fits no pillar is flagged to Tu as widening
+- A new line is checked against the seed. One that does not serve it is flagged to Tu as widening
   the game, not deepening it. **Where it ranks is Tu's call**; propose a position, never reorder a
   list silently.
-- A new pillar, or a change to one, is Tu's call and a decision (propose it, then log it).
+- There are no pillars until Tu has played the companions and fight sketches; then I propose some
+  from what he felt. A new pillar is Tu's call and a decision (propose it, then log it).
 - The **Seed** line is not a bet and is never tested or dropped. It is held fixed until the date its
   heading names; changing it, before or after, is Tu's call and a decision.
 - One line each, no explanation. Bump the `Last updated` date on every change.
