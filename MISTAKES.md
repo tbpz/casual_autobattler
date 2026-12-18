@@ -16,6 +16,109 @@
 
 ---
 
+### [2026-12-18 #4] Passed on a research agent's quote before spot-checking it
+
+- **Said:** Diablo 2 had "no definitive design document" (in a progress note to Tu and in entry #3).
+- **Actually:** the cited Shacknews page has no such line from Brevik; it says, in the article's own
+  narration, "There was no concrete plan, only a vision: Like Diablo, but bigger and better."
+- **Caught by:** my own spot-check of the agents' links, run after I had already relayed the quote.
+- **Why:** I relayed agent findings to Tu as they arrived, before the verification step in my own plan.
+- **Tag:** stated as fact without checking
+
+---
+
+### [2026-12-18 #3] Told Tu his masterpieces all started from "a picture of the whole", from memory
+
+- **Said:** "None of them came from polishing small sketches until a whole game showed up"; Zelda's
+  seed was "go to any place you can see", settled before anything was built, and its 2D sketch
+  "tested one piece of a whole they could already picture".
+- **Actually:** sourced research on all seven: only Pokemon (and loosely Hollow Knight) began from
+  a held feeling. Zelda began from a principle ("re-examine what is taken for granted") plus physics;
+  the slogan is not in any primary source, the 2D prototype was 3D underneath, shrines came midway,
+  and staff playthroughs fixed a world that first bored testers. Diablo 2 had "no definitive design
+  document"; Warcraft 3's first vision failed and was pulled back.
+- **Caught by:** myself, when Tu asked for the same answer checked against sources.
+- **Why:** I bent remembered stories to fit a neat conclusion that agreed with Tu's feeling, and
+  presented it as history.
+- **Tag:** stated as fact without checking
+
+---
+
+### [2026-12-18 #2] Said Mew was added to Pokemon "in secret", from memory
+
+- **Said:** in the from-memory answer on how Tu's masterpieces were made, "Mew was added in secret at
+  the very end" by Shigeki Morimoto.
+- **Actually:** Morimoto calls it "a prank that everyone right up to Tajiri-san was in on" (Iwata Asks,
+  Pokemon); it was hidden from players, not from the team. The ~300 freed bytes part holds.
+- **Caught by:** myself, when Tu asked for the same story checked against sources and the research
+  came back.
+- **Why:** I told a well-known story the way it is usually retold, and only marked the whole answer
+  "from memory" instead of checking the parts I was building an argument on.
+- **Tag:** stated as fact without checking
+
+---
+
+### [2026-12-18 #1] Logged that a failed bet "gets two more tries"
+
+- **Said:** in DECISIONS, the first bet "is played once and does not pass; it gets two more tries".
+- **Actually:** a bet is played once and dropped when it fails a fair test; "3 played tries" belongs to
+  tuning targets (`CLAUDE.md`, "Keeping BETS.html current"). The plan also said "add a Tries line to
+  the first bet's fold", which only tuning targets carry.
+- **Caught by:** myself, re-reading the BETS rules before editing `BETS.html`.
+- **Why:** I mixed up the bet rule with the tuning-target rule and wrote it into an append-only log.
+- **Tag:** stated as fact without checking
+
+---
+
+### [2026-12-17 #3] Offered three causes of "not good enough" without naming the gap first, one resting on an unchecked claim
+
+- **Said:** three causes (look and sound, no reason to explore, no danger on the way), including
+  "the sketches are plain shapes with no music".
+- **Actually:** "no music" is true (no audio in `sketches/`), but map 1 was redrawn on 2026-11-17 so
+  things look like what they are; "plain shapes" was not checked. Causes 2 and 3 rest on one trailer
+  reaction and my own knowledge of the games, not on Tu's words. And the gap itself was never named:
+  what Tu expected to feel, what he felt, at which moment (`CLAUDE.md`, "When Tu says something feels
+  wrong", step 1).
+- **Caught by:** Tu ("What evidence makes you come up quickly with these 3 assumptions?").
+- **Why:** I jumped to step 2 of the feels-wrong protocol and filled the slots with the strongest-
+  sounding guesses instead of first asking what "not good enough" felt like.
+- **Tag:** guessed instead of asking
+
+---
+
+### [2026-12-17 #2] Proposed collecting masterpiece moments as new, when it was done on 2026-11-03 and 2026-11-07
+
+- **Said:** the next step is to collect real moments from Tu's masterpieces, and explained why it
+  would show what the sketches are missing.
+- **Actually:** that was already done: why he stays and stops in each masterpiece (DECISIONS
+  2026-11-03, which gave map discovery) and his two Zelda weather moments (DECISIONS 2026-11-07).
+  The sketches were built from those answers.
+- **Caught by:** Tu ("I think we had done it before. It's when we found out I'm interest in map
+  discovering").
+- **Why:** I trusted STATE's "not started" row and Next up list instead of grepping DECISIONS for
+  earlier moment rounds before recommending one.
+- **Tag:** answered without checking the log
+
+---
+
+### [2026-12-17 #1] Proposed a "like this game, but with…" line by blending his three separate pulls
+
+- **Said:** "A Ghibli-feeling adventure where you solve puzzles and fight in the same world, with
+  fights that run themselves like an autobattler", and a "question theory" that all three pulls were
+  open questions.
+- **Actually:** each pull was about one game on its own. Ghibli to Tu means peaceful, beautiful art
+  and music, not adventure. Puzzle plus fight is natural in any game, so it adds no excitement. He is
+  not into autobattlers; he only wonders if that idea beats turn-based in a Pokemon-like game. The
+  question theory was too broad: which kind of question matters is the real thing to find out.
+- **Caught by:** Tu ("It's like a random mix of everything I said I'm interested too... cringe and
+  nonsense").
+- **Why:** I joined his three answers into one sentence to look like progress, and swapped his
+  words for mine (adventure, forceful pairing, autobattler as a taste) instead of keeping each pull
+  separate. This repeats MISTAKES 2026-11-17 #2: a line he has to imagine, built from my guess.
+- **Tag:** misread Tu's answer
+
+---
+
 ### [2026-12-16 #2] Said a game's mood must be its own; lonely moods came long before HK
 
 - **Said:** in the corrected answer, "the world and its mood" are what must be a game's own.

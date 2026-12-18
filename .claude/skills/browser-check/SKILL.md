@@ -1,6 +1,6 @@
 ---
 name: browser-check
-description: How to take a screenshot, check layout at phone size, or click through a page like a player, without launching Chrome. Use for design canvas frames, the prototype in a browser, or any UI check. The ban on launching Chrome itself lives in CLAUDE.md and still applies.
+description: How to take a screenshot, check layout at phone size, or click through a page like a player, without launching Chrome. Use for sketch pages, options pages, or any UI check. The ban on launching Chrome itself lives in CLAUDE.md and still applies.
 ---
 
 # Checking UI in a browser

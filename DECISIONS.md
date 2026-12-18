@@ -11,6 +11,7 @@
 > Entry format: `## [YYYY-MM-DD] [game|workflow] Title` → **Decision** / **Why** / **Replaces**.
 >
 > **Dropped systems** (a hit on one of these is history, not live rationale; the list is not exhaustive, and unlike entries it is edited in place):
+> - The whole roguelike autobattler prototype (squads, chains, runes, armies, runs, the design canvas), dropped 2026-12-18: [the dropping entry](#2026-12-18-game-the-roguelike-autobattler-prototype-is-dropped-the-map-discovery-sketches-are-the-project). Every entry below that rests on it is history.
 > - Merge heroes, dropped 2026-10-23: [the dropping entry](#2026-10-23-game-merge-heroes-are-dropped-variety-that-arrives-late-and-by-luck-is-not-a-new-hero-or-weapon). It overturns the entries of 2026-10-19, 2026-10-20 and 2026-10-21 that rest on merge heroes.
 > - Six named heroes and the 5-fight run, replaced 2026-09-23: [three roles and a 20-round run](#2026-09-23-game-three-roles-and-a-20-round-run-replace-six-named-heroes-and-a-5-fight-run).
 > - The cross-run Collection, dropped 2026-10-02: [entry](#2026-10-02-game-the-cross-run-collection-is-dropped).
@@ -21,6 +22,247 @@
 > - The post-win round summary screen, dropped 2026-10-16: [entry](#2026-10-16-game-the-post-win-round-summary-screen-is-dropped).
 
 ---
+
+## [2026-12-18] [workflow] Look, motion and tap options are drawn as a page on the sketch link; the design canvas, CHEATSHEET and REFERENCE are retired
+
+- **Decision:**
+  - The "draw, don't ask" rule stays, but options are drawn as one page of side-by-side screens under `sketches/`, published to the sketch link, like the map 1 looks page.
+  - The design canvas, `CHEATSHEET.md` and `REFERENCE.md` are retired with the prototype; so are the skills that kept them current.
+  - An options page never overwrites a sketch Tu has not played yet.
+- **Why:**
+  - Tu picked "On the sketch page" when asked where options should be drawn.
+  - The canvas held only prototype screens.
+  - The sketch link holds one page at a time, and the companions sketch there is still unplayed.
+- **Replaces:**
+  - The canvas parts of the 2026-10-16 "draw, don't ask" setup; the rule itself stays.
+
+## [2026-12-18] [game] The roguelike autobattler prototype is dropped; the map-discovery sketches are the project
+
+- **Decision:**
+  - Tu officially gives up the roguelike autobattler prototype.
+  - The map-discovery sketches under `sketches/` become the main work.
+  - The prototype's code, design canvas, cheatsheet, reference file, archive and logs are deleted; git history keeps them.
+  - Overturned verified lines (they rest on chains, runes, runs and armies): lead moment in plain runs, rune synergy, runes with skills, long chains, naming a chain's cause, best squad can lose, a run grows, a run never ends unchangeable, army re-skin, army runes, lasting progress between runs.
+  - Kept verified lines, because they hold for any game: the big payoff is rare, spectacle needs a real payoff, every HP loss has a visible cause, RNG alone fails "mine", a real decision brings new options, watching with no choice reads as idle, and the Pillar C and map lines.
+  - Prototype bets, tuning targets and parked run lines are removed from `BETS.html`.
+- **Why:**
+  - Tu: "Drop all works relate to the old prototype. I officially give up that idea."
+  - Tu: "Now I want to focus on the map discovery idea on the sketches. Make that the main one."
+  - Tu chose to keep the general lessons after the overturned lines were listed to him.
+  - Fits the seed and the real-time fight he controls (DECISIONS 2026-12-18).
+- **Replaces:**
+  - Overturns the prototype entries listed above; the "Dropped systems" list in the header names this entry.
+  - Settles "the prototype is kept but not built on" in STATE.
+
+## [2026-12-18] [game] New bet, second in the test order: a real-time fight I control makes the map more fun to come back to
+
+- **Decision:**
+  - New bet under pillar A: a real-time fight I control, where I can dodge what I see coming, makes the map more fun to come back to.
+  - The other way: no fight; the map is only discovery and puzzles.
+  - It ranks second, after the companions bet, which is built and needs only one play.
+- **Why:**
+  - Tu said yes to Claude's proposed line and spot: "yes it should".
+  - It rests on the two fight entries below: Tu controls his fighter like Hades, and the fun is dodging in real time.
+- **Replaces:**
+  - Nothing.
+
+## [2026-12-18] [workflow] The seed sits right under the Objective in BETS.html, held fixed for 1 month
+
+- **Decision:**
+  - The seed gets its own line in `BETS.html`, right under the Objective.
+  - It is held fixed for 1 month, until 2027-01-18; until then, every bet and sketch serves it and none reopens it.
+- **Why:**
+  - Tu picked Claude's proposed spot: "Yes right under objective."
+  - Tu set the length: "Just state 1 month".
+  - The sourced research of 2026-12-18: the makers of Tu's masterpieces kept one seed while every detail changed.
+- **Replaces:**
+  - Nothing.
+
+## [2026-12-18] [game] A fight is fun when I control the situation in real time and can dodge; one button is enough
+
+- **Decision:**
+  - The fun of a fight is controlling the situation in real time: if I see a hit coming, I can get out of the way.
+  - A simple input is enough: running around with one-button fighting, like Archero, is good.
+  - This is how a fast fight fits the Setup's "simple and relaxing": simple to control, not slow.
+- **Why:**
+  - Tu: "Running around with 1 button fight like Archero also goods."
+  - Tu: "What makes the fight fun may lies in a feeling that I can control the situation in real time."
+  - Tu: not like "I know it would hit me but I have no way to dodge it" in a turn-based game.
+- **Replaces:**
+  - Settles the open question in the fight entry below about fitting the Setup line.
+
+## [2026-12-18] [game] I control my fighter myself, like Hades; the camera is neither full 3D nor flat side-on
+
+- **Decision:**
+  - Tu controls the fighter himself, like Hades, not creatures that fight on their own.
+  - Full 3D like Zelda is too much: Tu is not a 3D fan.
+  - Pure side-on 2D like Hollow Knight feels too stuck for the maps, lacking depth.
+  - Not settled: how much 3D or 2D the view uses; it is balanced while making the game, case by case.
+- **Why:**
+  - Tu: "Yes just like Hades. Being like Zelda is a bit too much as I'm not really a 3D fan."
+  - Tu: "But pure 2D like Hollow knight feel a bit too stuck for the maps, lacks of depth maybe."
+  - Tu: "I need to balance the 3D or 2D view things while making the game depend on the situation."
+- **Replaces:**
+  - Settles the open question in the fight entry below about what "free" means.
+
+## [2026-12-18] [game] The fight on the map is fast and as free as possible, not turn-based or card-based
+
+- **Decision:**
+  - Besides discovery, the thing Tu wants to do on the map is fight.
+  - The fight is fast and as free as possible.
+  - Turn-based and card fights are out: they are slow and limit how you fight.
+  - Not settled: whether "free" means Tu controls the fighter himself, or his creatures fight on their own as in an autobattler.
+  - Not settled: how a fast fight fits the Setup line "simple and relaxing, asks for little attention on a tired evening".
+- **Why:**
+  - Tu: "The rest is what else should I do on that map. I always prefer a fight, a fast pace and as free as possbile one."
+  - Tu: "Not really a fan of turn base or card game because it slows and how you fight is limited."
+  - It fits his 2026-12-16 Botworld note: Pokemon's turn-based fight gets boring, and as a child he wondered if Pokemon fighting freely would be cooler.
+- **Replaces:**
+  - Nothing yet; the "no fights for now" of 2026-11-04 stands until a fight is chosen as the next thing to build.
+
+## [2026-12-18] [game] The seed is map discovery: reaching a place I know is there through a series of smart moves, free on every terrain
+
+- **Decision:**
+  - Tu picks map discovery as the seed of his masterpiece: the one idea held while everything else may change.
+  - The feeling: a place I know is there, and the joy of unlocking it through a series of smart moves.
+  - Going freely over every kind of terrain is part of the seed.
+  - Its root is older than this project: a map Tu has been obsessed with since childhood.
+  - Still open: what else the player does on the map (see the fight entry above).
+  - Not settled: where the seed sits in `BETS.html`, and how long it is held fixed.
+- **Why:**
+  - Sourced research on Tu's seven masterpieces (2026-12-18): each was found through years of small steps, but around one seed, often vague, that stayed while details changed.
+  - Tu: "Then I get more confidence about the sketches."
+  - Tu: "I'm always obsess with a map from my childhood, imagining on any place in that map, going freely on every terrain."
+  - Tu: "The joy of unlocking a place I know it's there by making a series of smart moves makes me feel good."
+  - It agrees with the four verified map lines in `BETS.html` (pillar C).
+- **Replaces:**
+  - Qualifies [2026-11-17 "improving one idea step by step doesn't give one"](#2026-11-17-workflow-tus-lost-belief-comes-from-having-no-picture-of-the-whole-masterpiece-improving-one-idea-step-by-step-doesnt-give-one): step-by-step work can lead somewhere once one seed is held; what was missing was the seed.
+
+## [2026-12-18] [game] The first bet is dropped after one fair play; a new creature must mean a new way to play, not just new content
+
+- **Decision:**
+  - The bet "seeing things I don't have yet, and roughly what they could be, pulls me back" is dropped, not retried.
+  - The test was fair: the hint showed and nothing hid it, and it did not pass.
+  - It taught a standard, now a verified line under pillar C: a hint of more content makes Tu curious about the next map but does not bring him back; a new thing must play differently.
+  - A new bet replaces it, first in the test order (Claude's proposed spot; Tu moves it if he wants): a new creature means a new way to play, not just new content, and the same obstacle can be passed several ways.
+  - It is tested by `sketches/companions/`.
+- **Why:**
+  - Bets are played once and dropped when they fail a fair test; "two more tries" in the entry below was wrong, tries belong to tuning targets.
+  - Tu: "It just introduce more content for the new map. And the play might still the same."
+- **Replaces:**
+  - The line "it gets two more tries" in the entry "First bet, try 1 played" below.
+  - The first bet in `BETS.html`.
+
+## [2026-12-18] [game] A creature's ability is used as "same obstacle, many solutions", on the map only; built as a new throwaway sketch
+
+- **Decision:**
+  - Several creatures can get past the same obstacle, each in its own way; Tu chooses who goes with him.
+  - Tu picked this over fights deciding which creature is cooler, and over walking abilities used everywhere.
+  - It stays on the map with no fights, so "no fights for now" (2026-11-04) stands.
+  - It is built as a new sketch, `sketches/companions/`; the evenings sketch is left as it is.
+  - Tu starts by picking one of three companions; each way through a wall leaves something different behind.
+- **Why:**
+  - Map sketch 5 added five walking moves and Tu found it plain; "adding more moves is not scalable" (2026-11-04).
+  - Tu's examples, a Pokemon's different ability and Hades' weapons, are abilities he can compare by using them.
+  - Tu picked the option marked recommended when asked where an ability should be used.
+- **Replaces:**
+  - Nothing.
+
+## [2026-12-18] [game] First bet, try 1 played: curious about map 2, but "the plainest way"; the concept itself must show there is more to play
+
+- **Decision:**
+  - The first bet is played once and does not pass; it gets two more tries.
+  - The hint made Tu curious about map 2 and look forward to it, so the fair test held.
+  - It is not enough: it only promises more content for a new map, and the play might stay the same.
+  - What would pass: the concept itself shows there is more to try, and a new thing plays differently, as Pokemon abilities and Hades weapons do.
+  - Nobody has to say there will be new weapons; looking at the game he should believe it is fun and different from what he has.
+- **Why:**
+  - Tu: "It's like the plainest way of doing that. But it just introduce more content for the new map."
+  - Tu: "The play might still the same which I would get bored after just a few time trying."
+  - Tu: "The Pokemon is not just a new pokemon. It's ability is different, and I really want to catch one to try their new abilities."
+  - Tu: "The sole concept of the game already tell me that there would be more to try."
+- **Replaces:**
+  - Nothing; it reports the play of the build from the entry "For this test Claude picks the way that would surprise Tu most".
+
+## [2026-12-17] [workflow] For this test Claude picks the way that would surprise Tu most and builds it; no options are drawn
+
+- **Decision:**
+  - For the "things I don't have yet" bet, Claude weighs the ways, picks the one most likely to surprise Tu, and builds it into map 1.
+  - No options are drawn on the canvas for this one.
+  - This is a one-off; the canvas rule for other look, motion and tap choices stands.
+- **Why:**
+  - Tu: "don't draw me option to pick. Assess the best options that could surprise me, base on what you've known about me and build one for map 1".
+  - Showing the options first would give the surprise away, and surprise is what the bet tests.
+- **Replaces:**
+  - Nothing; it sets aside the "draw, don't ask" rule for this one test.
+
+## [2026-12-17] [game] New first bet: seeing things I don't have yet, and roughly what they could be, pulls me back the next evening
+
+- **Decision:**
+  - New bet under pillar C, first in the test order (Claude's proposed spot; Tu said "add it").
+  - The bet: seeing things I don't have yet, and roughly what they could be, pulls me back the next evening.
+  - The other way: everything stays hidden, so each find is a pure surprise.
+  - It differs from the verified line "Tu stays while real new things are left to find": that line says new things must exist; this one says the game must show him they exist before he finds them.
+  - The test is map 1 of the evenings sketch with something unseen shown before its end.
+- **Why:**
+  - Tu picked the cause "the game shows nothing still to come" (DECISIONS 2026-12-17, entry below).
+  - Tu: "It provide in my mind a model of things I could expect to have if continue to play, so I would try to see what it is."
+- **Replaces:**
+  - Nothing.
+
+## [2026-12-17] [game] "Not good enough" is "Is that all it has?" at the end of map 1; the cause is that the game shows nothing still to come
+
+- **Decision:**
+  - The gap: map 1 is fun and Tu pushed to finish it, but at the end he thought "Is that all it has?"
+  - He expected maps 2 onward to be the same idea with new puzzles that would run out.
+  - Of three causes, Tu picked: the game shows nothing beyond what he has already met.
+  - Not picked: the game has only one idea; he was being pessimistic and map 2 would feel new.
+  - A simple core idea is fine; what brings him back is a picture in his head of things still to get.
+  - Map 1's end screen shows only the followers he already has (`sketches/evenings/index.html`).
+- **Why:**
+  - Tu: "the moment I completed it I also feel the not good enough. I thought 'Is that all it have?'"
+  - Tu: "As in Pokemon, I know that the concept is catching pokemon, train them and take them to a fight."
+  - Tu: "But each kind of pokemon, the long list of hidden one, their power, the unseen map makes me want to continue another night."
+  - Tu: "It provide in my mind a model of things I could expect to have if continue to play, so I would try to see what it is."
+- **Replaces:**
+  - Nothing; it names the "not good enough" of 2026-12-16.
+
+## [2026-12-16] [game] What pulled Tu in each yes video: a promised story with unknown gameplay, two things in one game, a fight he doubts works
+
+- **Decision:**
+  - The picture of the masterpiece starts from three pulls, one per yes game, in Tu's own words.
+  - Sky: the music and the movie-like opening, familiar from Ghibli, promise a good story.
+  - Sky: what is left is curiosity about the gameplay; plain gameplay would let it down.
+  - Oceanhorn: seeing a fight and a puzzle solved in the same game; either alone is "just an average game".
+  - Botworld Adventure: the autobattler fight, not the Pokemon theme; he asks "does this really work?"
+- **Why:**
+  - Tu on Sky: "If the gameplay is plain, then it's nothing like a visual novel."
+  - Tu on Oceanhorn: "Each of them when standing alone is just an average game. But combine them in one makes me feel interesting and want to try."
+  - Tu on Botworld: Pokemon's turn-based fight is familiar but gets boring, with limited interaction and variance.
+  - Tu on Botworld: an autobattler fight is more varied yet simple enough for mobile, "a good idea".
+  - Tu on Botworld: as a child he wondered if Pokemon fighting freely, as in the anime, would be cooler.
+- **Replaces:**
+  - Nothing; this is the "what made him say yes" step of the 2026-11-17 plan.
+
+## [2026-12-16] [game] Store-video reactions: yes to Sky, Oceanhorn and Botworld Adventure; no to the other five
+
+- **Decision:**
+  - Yes: Sky: Children of the Light, Oceanhorn, Botworld Adventure.
+  - No: Stardew Valley, Alba: A Wildlife Adventure, Monument Valley, Slay the Spire, Townscaper.
+  - Added from memory: Rune Factory 4, a game he was deep into about 20 years ago.
+  - Why he came back to Rune Factory 4 daily is vague now; it goes to the moments collection.
+- **Why:**
+  - Sky: the opening makes him curious about the world and the character, like Hollow Knight; the music sounds like Ghibli.
+  - Oceanhorn: he likes puzzle mixed with fighting; "truly Zelda-like".
+  - Botworld Adventure: a Pokemon-like game with autobattler combat; he wants to see how far the idea gets.
+  - Stardew Valley: too slow, the art is outdated with spiky 8-bit motion, and it reads as a Harvest Moon clone; he would play it only if the gameplay were extremely excellent.
+  - Alba: the art is too childish, wildlife does not interest him, the gameplay looks nothing special.
+  - Monument Valley and Slay the Spire: he has played them and nothing is left to explore, so those two "no" answers are not a taste no.
+  - Slay the Spire also: the art is too simple and cards are not his preferred way to interact.
+  - Townscaper: light and interesting, but the video suggests nothing more than that.
+  - Rune Factory 4 beat Harvest Moon for him: smoother art, music "as good as Pokemon", and more combat than farming.
+- **Replaces:**
+  - Nothing; this is the answer step of the 2026-11-17 plan.
 
 ## [2026-12-16] [game] Map building pauses; more map or more kinds of puzzle will not fix "not good enough"
 

@@ -1,20 +1,19 @@
 # CLAUDE.md — how to work with the context files
 
-This project's design context lives in five files with **different rules**:
+This project is Tu's search for his masterpiece game, built as small map-discovery sketches under `sketches/`. The roguelike autobattler prototype was dropped on 2026-12-18; its history lives in git and in the older `DECISIONS.md` entries. The design context lives in four files with **different rules**:
 
-- **[BETS.html](BETS.html)** — the objective (what every line serves: Tu keeps starting another run), the setup (the fixed base every bet must fit: mobile, simple and relaxing; not bets), then the bets and tuning targets, under three pillars (what the game must be great at; pillar D is parked at the bottom until other players count). It is an HTML page (open it in a browser) so each open line can fold open to its test questions. The verified list is the game's quality standard, grouped by pillar; below it, the bets (choices of what the game is about, in test order) and the tuning targets (goals, in work order), each tagged with its pillar. The objective is neither a bet nor a tuning target. One line each, no explanation. Every verified line carries a proof link to the DECISIONS entry that settled it. Carries a `Last updated` line.
+- **[BETS.html](BETS.html)** — the objective (what every line serves: Tu finishes a sitting and comes back for another), the seed (the one idea every bet and sketch serves, held fixed until its stated date; not a bet), the setup (the fixed base every bet must fit: mobile, simple and relaxing; not bets), then the bets and tuning targets, under three pillars (what the game must be great at; pillar D is parked at the bottom until other players count). It is an HTML page (open it in a browser) so each open line can fold open to its test questions. The verified list is the game's quality standard, grouped by pillar; below it, the bets (choices of what the game is about, in test order) and the tuning targets (goals, in work order), each tagged with its pillar. The objective is neither a bet nor a tuning target. One line each, no explanation. Every verified line carries a proof link to the DECISIONS entry that settled it. Carries a `Last updated` line.
 - **[STATE.md](STATE.md)** — what is true *right now*, and what to do next. Present tense. Rewritten wholesale, never appended to. Two layers: layer 1 (above the rule) is a 60-second re-orientation read; layer 2 is the working index of status, open questions, and pointers. Bets live in BETS.html, not here.
 - **[DECISIONS.md](DECISIONS.md)** — the append-only history of decisions and their rationale. Dated, newest at top. Never edited or deleted, only added to.
-- **[REFERENCE.md](REFERENCE.md)** — the near-static material: the game's mechanical shape, reference games, standing constraints. Edited only when it is actually wrong; **a sync never regenerates it**.
-- **[CHEATSHEET.md](CHEATSHEET.md)** — the current rules and numbers of every mark, relic, card, duo and role ability, one line each. Derived from the code, never the source of truth; kept current automatically (see "Keeping CHEATSHEET.md current").
+- **[MISTAKES.md](MISTAKES.md)** — the append-only log of times I stated something and had to reverse it (see "When I make a mistake").
 
 Placement rules:
 
 - If a line needs history to make sense, it belongs in DECISIONS.md, not STATE.md.
-- If a line explains *how a mechanism works*, it belongs in the code — `prototype/src/sim/config.ts` holds every tunable in one place. STATE names where a piece stands and points; it never paraphrases behaviour.
-- A line earns a place in STATE only if it would change what the reader does next session. Everything else is reference.
+- If a line explains *how a mechanism works*, it belongs in the sketch's own `index.html` (and its check script). STATE names where a piece stands and points; it never paraphrases behaviour.
+- A line earns a place in STATE only if it would change what the reader does next session. Everything else is history.
 
-The `decision-log`, `state-sync`, `cheatsheet-update`, `canvas-update` and `browser-check` skills referenced below live in `.claude/skills/` and are tracked with this repo.
+The `decision-log`, `state-sync`, `sketch-options` and `browser-check` skills referenced below live in `.claude/skills/` and are tracked with this repo.
 
 ## On session start — the READ protocol
 
@@ -22,14 +21,12 @@ The `decision-log`, `state-sync`, `cheatsheet-update`, `canvas-update` and `brow
 2. **Read the verified list in `BETS.html` before proposing any design solution.** It is the quality
    standard. Say which verified bet a proposal could break, or that it breaks none. The bets and
    tuning lists are read when deciding what to work on next.
-3. **Read `REFERENCE.md` only when you need the game's mechanical shape** — it is stable, so re-reading it every session is wasted.
-   Read `CHEATSHEET.md` when you need a card, relic, mark or ability number — it is current by rule.
-4. **Do not read `DECISIONS.md` top-to-bottom.** Only grep it to answer a "why did we decide X?" question.
+3. **Do not read `DECISIONS.md` top-to-bottom.** Only grep it to answer a "why did we decide X?" question.
    - Every entry is tagged `[game]` or `[workflow]` in its heading; search `\[game\]` for game rationale and `\[workflow\]` for how we work.
    - Before trusting a hit, check the dropped-systems list in the file's header, then grep the hit entry's title. A later entry whose **Replaces** names it wins.
-5. **Staleness check:** if `DECISIONS.md` has entries newer than `STATE.md`'s `Last synced` date, STATE is behind — trust the newer DECISIONS entries, tell the user in one line that STATE is stale, and re-sync it (see "Rewriting STATE.md").
-6. `STRATEGY.md` is deprecated pending a rewrite; do not treat it as current.
-7. `DECISIONS.md` has an in-place archive boundary: entries below the `ARCHIVE` rule predate the 2026-07-18 pivot and describe a superseded game design. Discount grep hits below that line as history, not live rationale, unless the question is specifically about the pre-pivot era.
+   - Anything about squads, chains, runes, armies, runs or the design canvas rests on the dropped prototype: history, not live rationale.
+4. **Staleness check:** if `DECISIONS.md` has entries newer than `STATE.md`'s `Last synced` date, STATE is behind — trust the newer DECISIONS entries, tell the user in one line that STATE is stale, and re-sync it (see "Rewriting STATE.md").
+5. `DECISIONS.md` has an in-place archive boundary: entries below the `ARCHIVE` rule predate the 2026-07-18 pivot and describe a superseded game design. Discount grep hits below that line as history, not live rationale, unless the question is specifically about the pre-pivot era.
 
 ## During the session — the DECISION protocol
 
@@ -66,8 +63,8 @@ Before writing any code for it:
 
 Also:
 
-- If the fix is a look, motion or tap choice, the options still go on the canvas (see "Choosing UI,
-  animation and interaction" below).
+- If the fix is a look, motion or tap choice, the options are drawn on an options page (see
+  "Choosing UI, animation and interaction" below).
 - If a new big system is about to start while the last one has been played by no one but Tu, say
   so before building.
 - When he asks for a quick, clearly scoped change ("make it 20% faster"), that is not a feeling —
@@ -144,6 +141,8 @@ Update `BETS.html` in the same change as the DECISIONS entry that settles a bet 
   the game, not deepening it. **Where it ranks is Tu's call**; propose a position, never reorder a
   list silently.
 - A new pillar, or a change to one, is Tu's call and a decision (propose it, then log it).
+- The **Seed** line is not a bet and is never tested or dropped. It is held fixed until the date its
+  heading names; changing it, before or after, is Tu's call and a decision.
 - One line each, no explanation. Bump the `Last updated` date on every change.
 - No notes: a reason, a move or a drop is said in DECISIONS, never as a line in BETS.html. What a
   dropped bet taught goes into the verified list as a line with its proof link.
@@ -164,37 +163,11 @@ Update `BETS.html` in the same change as the DECISIONS entry that settles a bet 
   breaks a verified bet is flagged before it is logged, never silently overriding it (see step 1 of
   "During the session — the DECISION protocol").
 
-## Keeping CHEATSHEET.md current
-
-Update `CHEATSHEET.md` in the same change, **without asking**, whenever a change touches a rule or number it lists:
-
-- A constant in `prototype/src/sim/config.ts` that a mark, relic, card, duo or chain ability uses.
-- A definition in `prototype/src/sim/cards/defs/`.
-- The relic, upgrade or offer-gate rules in `sim/relics.ts`, `sim/roles.ts`, `sim/cards/index.ts`.
-- A card, relic, mark or ability added, removed or renamed.
-
-**Invoke the `cheatsheet-update` skill**, which carries the editing steps. It needs no DECISIONS entry and is not a STATE sync.
-
-## Keeping the design canvas current
-
-Sessions often make a quick UI adjustment straight in the prototype. Update the canvas in the same
-change, **without asking**, whenever a change alters how the built game looks or behaves on screen
-(colours, sizes, layout, wording, motion or timing) in a file `design/HANDOFF.md` "Built in the
-prototype" names: the `render/*.ts` screen modules, `style.css`, `screens.css`, `termCards.css`.
-Refactors with no visible change, dev-only URL params and screens no frame draws are not triggers.
-
-- By default the frames are redrawn to match. If the code differs only because of a limit of the
-  build, not a design call, note it under "Where the build differs from the canvas" instead.
-- Publish once, at the end of the task, before saying it is done. The steps are in `design/HANDOFF.md`
-  under "Publishing"; the rule under "Changing the design canvas" below still applies.
-
-**Invoke the `canvas-update` skill**, which carries the editing steps. It needs no DECISIONS entry and is not a STATE sync.
-
 ## Editing files
 
 Python is not installed on Tu's laptop — `python` is only the Microsoft Store stub. Never use
 `python` for file edits or scripts. Use the Edit/Write tools; for a scripted bulk edit across many
-files, use `node` (installed, since the prototype is TypeScript) with the script in the scratchpad.
+files, use `node` (installed; the sketch check scripts use it) with the script in the scratchpad.
 
 On Windows, never chain shell commands (`cd x && y`, `|`, `;`, `&`). A chained command always asks
 Tu for permission, even when harmless. Run each step as its own call, and use absolute paths
@@ -213,25 +186,22 @@ puts the JumpCloud Go extension into every Google Chrome profile, including thro
   carries the safe headless command and the Claude in Chrome route. If neither works, ask — never
   fall back to launching Chrome yourself.
 
-## Changing the design canvas
-
-Tu sees canvas changes only through the canvas link, never in the local files. So a change to
-`design/canvas/` is not finished until it is published there and the live page has been read back
-— the steps are in `design/HANDOFF.md` under "Publishing".
-
-- Any plan that touches `design/canvas/` lists "publish to the canvas link" as a step.
-- If I stop before publishing, I say plainly that the canvas still shows the old version.
-
 ## Publishing sketches
 
 There is one sketch page: https://claude.ai/artifact/MFarQqFKSrJqLZrbStvCeF. Every new sketch
 replaces it — read it with the Artifact tool, then publish with `url` set to that link. Never
 publish a sketch as a new page unless Tu asks for one.
 
+- Tu sees a sketch only through that link, never in the local files. A change is not finished until
+  it is published and the live page has been read back.
+- If I stop before publishing, I say plainly that the link still shows the old version.
+- **Never replace a sketch Tu has not played yet.** The link holds one page at a time; if it holds
+  an unplayed sketch, ask before publishing anything over it.
+
 ## Choosing UI, animation and interaction: draw, don't ask
 
 Tu cannot judge a look, a motion or a tap flow from a question in words. For these choices only,
-**do not ask — draw each option as its own screen on the canvas** and let him pick by looking.
+**do not ask — draw each option as its own screen on an options page** and let him pick by looking.
 
 - **In scope:** how the game looks (layout, colour, size, wording in place), how it moves
   (animation, timing, motion), and how it responds to the player (taps, gestures, screen flow,
@@ -239,15 +209,16 @@ Tu cannot judge a look, a motion or a tap flow from a question in words. For the
 - **Out of scope** (these stay normal questions): game rules, numbers, balance, names of mechanics,
   code or file structure.
 - **The rule:** for an in-scope choice, never use AskUserQuestion or a text question, in plan mode
-  or out. Draw one screen per option, publish to the canvas link, say in one line which frames to
-  look at, then stop until he picks.
-- **Drawing is still asking.** Never build, redraw into the real frames, or log an option he has not
-  chosen. If there is only one sensible option it is not a choice: draw it as a proposal, as usual.
-- **In plan mode** the canvas cannot be edited, so the plan's first step is "draw the options on the
-  canvas and publish, then stop for Tu's pick". Build steps come after his pick.
-- **Not affected:** Open points that can't be settled by looking (for example "check on a real
-  phone") stay as text in HANDOFF. Once Tu picks a drawn option, that is a decision: log it without
-  asking.
+  or out. Draw one screen per option on one page under `sketches/`, publish it to the sketch link
+  (see "Publishing sketches" for what it may not replace), say in one line which screens to look at,
+  then stop until he picks.
+- **Drawing is still asking.** Never build or log an option he has not chosen. If there is only one
+  sensible option it is not a choice: draw it as a proposal, as usual.
+- **In plan mode** files cannot be written, so the plan's first step is "draw the options on an
+  options page and publish, then stop for Tu's pick". Build steps come after his pick.
+- **Not affected:** open points that can't be settled by looking (for example "check on a real
+  phone") stay as text in `STATE.md`. Once Tu picks a drawn option, that is a decision: log it
+  without asking.
 
-**Invoke the `canvas-options` skill**, which carries the steps. It needs no DECISIONS entry until
+**Invoke the `sketch-options` skill**, which carries the steps. It needs no DECISIONS entry until
 Tu picks.

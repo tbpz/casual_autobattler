@@ -13,7 +13,7 @@ Append-only means entries are never edited or deleted once written. That makes w
 
 **1. Decision, not diff.** An entry records the *principle adopted* and *the evidence that forced it* — not a changelog of what values moved.
 - Numbers are allowed only as **frozen, dated evidence**: "measured 100% run completion, 0.00 deaths/run at n=2000" is correct forever, because it's scoped to a measurement event that already happened.
-- Numbers are **never** recorded as **resulting settings**: "set `difficultyRampFactor` 1.06 → 1.12" goes stale the moment the next tuning pass changes it, and — because entries can't be edited — becomes a silent contradiction sitting in the log forever. Current constants live in code (`prototype/src/sim/config.ts`, `heroes.ts`); point there instead of restating the value.
+- Numbers are **never** recorded as **resulting settings**: "set `difficultyRampFactor` 1.06 → 1.12" goes stale the moment the next tuning pass changes it, and — because entries can't be edited — becomes a silent contradiction sitting in the log forever. Current constants live in the sketch's own code (`sketches/<name>/index.html`); point there instead of restating the value.
 - If a line is fully recoverable from `git log -p <file>`, cut it and name the commit or file instead of transcribing the diff into prose.
 
 **2. One claim per bullet.** Write short bullets, one claim each — not a single paragraph-length bullet carrying the whole decision. This is what keeps `grep` useful: `CLAUDE.md`'s "grep it, don't read it" rule only holds if a grep hit is a line, not a 2–4KB block of prose. A reader (or an agent) grepping a keyword should land on one checkable claim, not the entire entry.
